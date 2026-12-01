@@ -6,7 +6,7 @@ USER root
 
 # Helm chart tooling (chart-repo specific, not centralized)
 RUN ARCH=$([ "${TARGETARCH}" = "amd64" ] && echo "x86_64" || echo "arm64") && \
-    curl -fsSL "https://github.com/norwoodj/helm-docs/releases/download/v1.15.0/helm-docs_1.14.2_Linux_${ARCH}.tar.gz" \
+    curl -fsSL "https://github.com/norwoodj/helm-docs/releases/download/v1.15.1/helm-docs_1.14.2_Linux_${ARCH}.tar.gz" \
     | tar -xz -C /usr/local/bin helm-docs
 
 RUN curl -fsSL "https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform-linux-${TARGETARCH}.tar.gz" \
