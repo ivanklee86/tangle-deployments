@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   tangle:
   - apiVersion: v2
+    appVersion: 1.1.1
+    created: "2026-12-08T23:02:24.784642599Z"
+    description: Tangle is a helper app that makes using multiple ArgoCDs in a hub
+      & spoke model fun and easy!.
+    digest: 6fe1af39de8e5fa5bc1cd9f8700007016904d0507abaf7d8ca84fc8cfe6843f8
+    home: https://github.com/ivanklee86/tangle
+    keywords:
+    - argocd
+    - tangle
+    name: tangle
+    sources:
+    - https://github.com/ivanklee86/tangle
+    - https://github.com/ivanklee86/tangle-charts/charts/tangle
+    type: application
+    urls:
+    - https://github.com/ivanklee86/tangle-deployments/releases/download/tangle-1.1.1/tangle-1.1.1.tgz
+    version: 1.1.1
+  - apiVersion: v2
     appVersion: 1.1.0
     created: "2026-11-26T20:10:53.947337746Z"
     description: Tangle is a helper app that makes using multiple ArgoCDs in a hub
@@ -379,4 +397,4 @@ entries:
     urls:
     - https://github.com/ivanklee86/tangle-deployments/releases/download/tangle-0.0.1/tangle-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-26T20:10:53.947490031Z"
+generated: "2026-12-08T23:02:24.784781197Z"
